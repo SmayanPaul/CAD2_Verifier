@@ -4,8 +4,7 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
-# Generated inspection and verification outputs
-**/results/
+# Generated inspection and zip archives
 **/results.zip
 **/align_check.png
 **/contact_sheet.png
